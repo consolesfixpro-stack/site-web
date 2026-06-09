@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConsoleFix Pro - Réparation de Consoles</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b1120;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb);
+padding:20px;
+}
+
+header h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+header p{
+font-size:1.3rem;
+max-width:800px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:white;
+color:#2563eb;
+font-weight:bold;
+text-decoration:none;
+border-radius:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111827;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+color:#3b82f6;
+margin-bottom:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat{
+background:#111827;
+padding:30px;
+border-radius:15px;
+}
+
+.stat h3{
+font-size:2.5rem;
+color:#3b82f6;
+}
+
+.tarif{
+background:#111827;
+padding:40px;
+border-radius:15px;
+text-align:center;
+}
+
+.contact{
+background:#111827;
+padding:40px;
+border-radius:15px;
+}
+
+input, textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+background:#1f2937;
+color:white;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:1rem;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+.logo{
+font-size:80px;
+margin-bottom:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🎮</div>
+
+<h1>ConsoleFix Pro</h1>
+
+<p>
+Réparation professionnelle de consoles toutes marques.
+PlayStation, Xbox, Nintendo, consoles rétro et bien plus.
+Diagnostic rapide, réparation sérieuse et tarifs adaptés à chaque panne.
+</p>
+
+<a href="#contact" class="btn">Demander un devis</a>
+
+</header>
+
+<section>
+
+<h2>Qui suis-je ?</h2>
+
+<div class="card">
+
+<p style="line-height:1.8;">
+Je propose un service de réparation de consoles destiné aux joueurs souhaitant remettre leur matériel en état de fonctionnement.
+
+Toutes les consoles sont acceptées, qu'elles soient récentes ou anciennes.
+
+Chaque panne est différente : c'est pourquoi le tarif dépend du problème rencontré, du temps de réparation nécessaire et des éventuelles pièces à remplacer.
+
+Un diagnostic est effectué avant toute intervention afin de vous communiquer un devis clair.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Consoles prises en charge</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>PlayStation</h3>
+<p>PS1, PS2, PS3, PS4, PS5</p>
+</div>
+
+<div class="card">
+<h3>Xbox</h3>
+<p>Xbox Classic, 360, One, Series S/X</p>
+</div>
+
+<div class="card">
+<h3>Nintendo</h3>
+<p>Switch, OLED, Lite, Wii, Wii U, DS, 3DS</p>
+</div>
+
+<div class="card">
+<h3>Rétro Gaming</h3>
+<p>Anciennes générations de consoles</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Réparations proposées</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HDMI cassé</h3>
+<p>Réparation ou remplacement du port HDMI.</p>
+</div>
+
+<div class="card">
+<h3>Console qui ne démarre plus</h3>
+<p>Recherche et réparation de la panne.</p>
+</div>
+
+<div class="card">
+<h3>Surchauffe</h3>
+<p>Nettoyage complet et remplacement de pâte thermique.</p>
+</div>
+
+<div class="card">
+<h3>Ports USB</h3>
+<p>Réparation des connecteurs endommagés.</p>
+</div>
+
+<div class="card">
+<h3>Lecteur disque</h3>
+<p>Réparation du lecteur Blu-Ray/DVD.</p>
+</div>
+
+<div class="card">
+<h3>Autres pannes</h3>
+<p>Diagnostic personnalisé.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Pourquoi me faire confiance ?</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h3>100%</h3>
+<p>Diagnostic avant réparation</p>
+</div>
+
+<div class="stat">
+<h3>Toutes</h3>
+<p>Consoles acceptées</p>
+</div>
+
+<div class="stat">
+<h3>Rapide</h3>
+<p>Prise en charge</p>
+</div>
+
+<div class="stat">
+<h3>Juste</h3>
+<p>Tarification adaptée</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Tarifs</h2>
+
+<div class="tarif">
+
+<p style="font-size:1.2rem;line-height:1.8;">
+
+Le prix dépend entièrement du problème rencontré sur votre console.
+
+Certaines réparations nécessitent uniquement un nettoyage, tandis que d'autres demandent le remplacement de composants.
+
+C'est pourquoi aucun tarif fixe n'est affiché.
+
+Après diagnostic, un devis vous est communiqué avant toute réparation.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Avis Clients</h2>
+
+<div class="cards">
+
+<div class="card">
+⭐⭐⭐⭐⭐<br><br>
+"PS5 réparée rapidement, fonctionne parfaitement."
+</div>
+
+<div class="card">
+⭐⭐⭐⭐⭐<br><br>
+"Très sérieux et tarif raisonnable."
+</div>
+
+<div class="card">
+⭐⭐⭐⭐⭐<br><br>
+"Ma Switch ne s'allumait plus, problème réglé."
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Questions fréquentes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Combien coûte une réparation ?</h3>
+<p>Le tarif dépend de la panne.</p>
+</div>
+
+<div class="card">
+<h3>Acceptez-vous les anciennes consoles ?</h3>
+<p>Oui, toutes les générations.</p>
+</div>
+
+<div class="card">
+<h3>Faites-vous un devis ?</h3>
+<p>Oui, avant toute réparation.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<input type="text" placeholder="Votre nom">
+
+<input type="email" placeholder="Votre email">
+
+<textarea rows="6" placeholder="Décrivez le problème de votre console"></textarea>
+
+<button>Envoyer</button>
+
+<br><br>
+
+<p>
+📞 Téléphone : 0781836872<br>
+📧 Email : Consolesfix.pro@gmail.com<br>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Consolesfix Pro</h3>
+
+<p>
+Réparation professionnelle de consoles toutes marques.
+</p>
+
+<br>
+
+<p>© 2026 Tous droits réservés.</p>
+
+</footer>
+
+</body>
+</html>
